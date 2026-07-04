@@ -1,0 +1,10 @@
+---
+description: Always include the SwiftUI specification in agent context
+alwaysApply: true
+---
+
+# SwiftUI Specification Context
+
+Always read `SPEC-SwiftUI.md` from the workspace root before planning, answering, or editing code in this project.
+
+Use the specification as the source of truth for SwiftUI architecture, UI behavior, naming, and implementation decisions. If a request conflicts with `SPEC-SwiftUI.md`, call out the conflict before proceeding.
